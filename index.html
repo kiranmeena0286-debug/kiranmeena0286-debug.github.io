@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiran Meena | Data Scientist & ML Engineer</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #f8fafc;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+        }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(15,23,42,1) 0%, rgba(30,41,59,1) 100%);
+            border-bottom: 1px solid #334155;
+        }
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: -webkit-linear-gradient(#38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        h2 {
+            font-weight: 400;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        .tag {
+            background-color: #0f172a;
+            color: #38bdf8;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            border: 1px solid #38bdf8;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 16px;
+            background-color: var(--accent-color);
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #7dd3fc;
+        }
+        .contact {
+            text-align: center;
+            margin-top: 50px;
+            padding: 40px;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+        }
+        .contact a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-size: 1.2rem;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kiran Meena</h1>
+    <h2>Data Scientist & ML Engineer | NIT Warangal</h2>
+    <p style="max-width: 600px; margin: 20px auto; color: #cbd5e1;">Building end-to-end ML systems with an engineer's precision — from hypothesis to deployment. Specializing in NLP, Time-Series, and Materials Informatics.</p>
+    <a href="https://github.com/kiranmeena0286-debug" class="btn">View GitHub</a>
+    <a href="https://linkedin.com/in/kiranmeena-ds" class="btn" style="background-color: transparent; border: 1px solid var(--accent-color); color: var(--accent-color); margin-left: 10px;">LinkedIn</a>
+</header>
+
+<div class="container">
+    <h2 class="section-title">Production Projects</h2>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>MatPredict</h3>
+            <p>ML-driven materials property prediction. Built stacked ensembles (XGBoost, Ridge) predicting tribological properties of MoS2 coatings from process parameters.</p>
+            <div class="tags">
+                <span class="tag">XGBoost</span> <span class="tag">Optuna</span> <span class="tag">FastAPI</span> <span class="tag">Streamlit</span>
+            </div>
+            <a href="https://github.com/kiranmeena0286-debug/matpredict" class="btn">View Code</a>
+        </div>
+        
+        <div class="card">
+            <h3>ChurnGuard</h3>
+            <p>End-to-end customer churn classification engine on a 500k+ record database. Deployed a SMOTE-optimized XGBoost model via Docker and FastAPI.</p>
+            <div class="tags">
+                <span class="tag">Classification</span> <span class="tag">PostgreSQL</span> <span class="tag">Docker</span>
+            </div>
+            <a href="https://github.com/kiranmeena0286-debug/churnguard" class="btn">View Code</a>
+        </div>
+        
+        <div class="card">
+            <h3>SentiScope</h3>
+            <p>Multi-domain NLP sentiment analysis pipeline comparing TF-IDF with a Bidirectional LSTM neural network for 5-class sentiment prediction.</p>
+            <div class="tags">
+                <span class="tag">TensorFlow</span> <span class="tag">Keras</span> <span class="tag">NLP</span> <span class="tag">BiLSTM</span>
+            </div>
+            <a href="https://github.com/kiranmeena0286-debug/sentiscope" class="btn">View Code</a>
+        </div>
+        
+        <div class="card">
+            <h3>StockPulse</h3>
+            <p>Financial time-series forecasting system comparing ARIMA, Prophet, and attention-enhanced PyTorch LSTMs with walk-forward validation.</p>
+            <div class="tags">
+                <span class="tag">PyTorch</span> <span class="tag">Prophet</span> <span class="tag">Time-Series</span>
+            </div>
+            <a href="https://github.com/kiranmeena0286-debug/stockpulse" class="btn">View Code</a>
+        </div>
+    </div>
+
+    <div class="contact">
+        <h2 style="color: var(--text-color); margin-top: 0;">Get In Touch</h2>
+        <p>Currently open for Data Scientist and ML Engineer roles.</p>
+        <div style="margin-top: 20px;">
+            <a href="mailto:kiran.meena.ds@gmail.com">kiran.meena.ds@gmail.com</a>
+            <a href="https://github.com/kiranmeena0286-debug">GitHub</a>
+            <a href="https://linkedin.com/in/kiranmeena-ds">LinkedIn</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
